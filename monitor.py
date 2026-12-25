@@ -22,7 +22,7 @@ DATE_PATTERN = re.compile(
 )
 
 STATE_FILE = Path("state.json")
-NTFY_TOPIC = os.environ["NTFY_TOPIC"]
+NTFY_TOPIC = os.environ["ugc-dune3-f44dc43814c7a15d0bf5c7e22b454881"]
 NTFY_TOKEN = os.getenv("NTFY_TOKEN", "")
 
 
